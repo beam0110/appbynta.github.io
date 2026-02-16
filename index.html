@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App PREMIMUM BY NTA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>APP PREMIMUM BY NTA</h1>
+    <div id="navMenu"></div>
+</header>
+
+<!-- AUTH -->
+<section id="authSection"></section>
+
+<!-- SHOP -->
+    <section id="shopSection" class="hidden">
+
+    <div class="luxury-banner">
+        <div class="banner-track">
+        ยินดีต้อนรับลูกค้าทุกท่าน เข้าสู่เว็บไซต์ App premium by nta ร้านค้าขายแอปพลิเคชันพรีเมี่ยมที่มาพร้อมกับคุณภาพยอดเยี่ยมและบริการที่ไว้ใจได้ หากติดปัญหาใด สามารถทักสอบถามได้ทุก 24 ชม.
+        </div>
+    </div>
+
+    <h2>สินค้าทั้งหมด</h2>
+    <input type="text" id="searchInput" placeholder="ค้นหาสินค้า...">
+    <div id="productList"></div>
+</section>
+
+<!-- CART -->
+<section id="cartSection" class="hidden">
+    <h2>ตะกร้า</h2>
+    <div id="cartItems"></div>
+    <p id="totalPrice"></p>
+    <button id="checkoutBtn">สั่งซื้อ</button>
+</section>
+
+<!-- HISTORY -->
+<section id="historySection" class="hidden">
+    <h2>ประวัติการสั่งซื้อ</h2>
+    <div id="orderHistory"></div>
+</section>
+
+<!-- ADMIN -->
+<section id="adminSection" class="hidden">
+    <h2>Admin Panel</h2>
+    <div id="allOrders"></div>
+</section>
+
+<script src="script.js"></script>
+<!-- REVIEW -->
+<section id="reviewSection" class="hidden">
+    <h2>รีวิวสินค้า</h2>
+
+    <select id="ratingInput">
+        <option value="5">⭐⭐⭐⭐⭐</option>
+        <option value="4">⭐⭐⭐⭐</option>
+        <option value="3">⭐⭐⭐</option>
+        <option value="2">⭐⭐</option>
+        <option value="1">⭐</option>
+    </select>
+
+    <input type="text" id="reviewText" placeholder="เขียนความคิดเห็น...">
+    <button onclick="addReview()">ส่งรีวิว</button>
+
+    <div id="reviewList"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contactSection" class="hidden">
+    <h2>ติดต่อผู้ดูแล</h2>
+    <p>📞 โทร: 080-657-9736</p>
+    <p>📧 Email: admin.com</p>
+    <p>💬 Line: @adminappbynta</p>
+</section>
+
+</body>
+</html>

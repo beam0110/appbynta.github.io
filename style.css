@@ -1,0 +1,314 @@
+/* ===== ULTRA LUXURY PURPLE ===== */
+:root{
+  --p1:#762fce;
+  --p2:#c77dff;
+  --bg1:#17022b;
+  --bg2:#2a004d;
+}
+
+nav a,
+.navbar a,
+.menu a,
+button {
+    font-family: 'Prompt', sans-serif !important;
+}
+
+body{
+  margin:0;
+  font-family:'Kanit','Poppins',sans-serif;  color:#fff;
+  background:linear-gradient(-45deg,#2a004d,#3a0066,#4b0082,#1a0033);
+  background-size:400% 400%;
+  animation:bgMove 15s ease infinite;
+  overflow-x:hidden;
+  box-shadow: inset 0 0 150px rgba(157,77,255,0.25);
+
+}
+
+/* Animated Background */
+@keyframes bgMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* Sparkle Layer */
+.sparkle{
+  position:fixed;
+  width:4px;height:4px;
+  background:var(--p2);
+  border-radius:50%;
+  opacity:0.7;
+  animation:floatUp 8s linear infinite;
+}
+
+@keyframes floatUp{
+  from{transform:translateY(100vh);opacity:0}
+  20%{opacity:1}
+  to{transform:translateY(-10vh);opacity:0}
+}
+
+/* Header Glass */
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  backdrop-filter:blur(15px);
+  background:rgba(20,0,40,0.6);
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid var(--p1);
+  animation:fadeDown .8s ease;
+}
+
+header h1{
+    font-size:28px;
+    background:linear-gradient(90deg,#ffffff,#d6b3ff,#ffffff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+h1{
+    font-family:'Poppins',sans-serif;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+h2{
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+/* Nav Buttons */
+#navMenu button{
+  margin-left:10px;
+  padding:8px 18px;
+  border-radius:30px;
+  border:1px solid var(--p1);
+  background:transparent;
+  color:var(--p2);
+  cursor:pointer;
+  transition:.4s;
+  position:relative;
+  overflow:hidden;
+}
+
+#navMenu button::before{
+  content:'';
+  position:absolute;
+  top:0;left:-100%;
+  width:100%;height:100%;
+  background:linear-gradient(120deg,transparent,var(--p2),transparent);
+  transition:.6s;
+}
+
+#navMenu button:hover::before{
+  left:100%;
+}
+
+#navMenu button:hover{
+  background:linear-gradient(45deg,var(--p1),var(--p2));
+  color:#fff;
+  box-shadow:0 0 20px var(--p1);
+  transform:translateY(-3px);
+}
+
+/* Sections */
+section{
+  padding:40px;
+  animation:fadeIn .8s ease;
+}
+
+.hidden{display:none}
+
+/* Product Grid */
+#productList{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.product{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  padding:20px;
+  border-radius:20px;
+  text-align:center;
+  transition:.4s;
+  box-shadow:0 0 25px rgba(138,43,226,.2);
+}
+
+.product:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 0 35px var(--p1);
+}
+
+.product img{
+  width:100%;
+  border-radius:15px;
+}
+
+/* Buttons */
+button{
+  background:linear-gradient(45deg,var(--p1),var(--p2));
+  border:none;
+  padding:8px 18px;
+  border-radius:25px;
+  color:#fff;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  transform:scale(1.07);
+  box-shadow:0 0 15px var(--p2);
+}
+
+/* Inputs */
+input,select,textarea{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:10px;
+  border:none;
+  background:rgba(255,255,255,.08);
+  color:#fff;
+}
+
+/* Cards */
+#orderHistory div,
+#allOrders div,
+#reviewList div{
+  background:rgba(255,255,255,.05);
+  padding:15px;
+  border-radius:15px;
+  margin:15px 0;
+  box-shadow:0 0 25px rgba(138,43,226,.2);
+  transition:.3s;
+}
+
+#orderHistory div:hover,
+#allOrders div:hover,
+#reviewList div:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 30px var(--p1);
+}
+
+/* Toast */
+.toast{
+  position:fixed;
+  bottom:30px;
+  right:30px;
+  background:rgba(0,0,0,.7);
+  backdrop-filter:blur(10px);
+  padding:15px 25px;
+  border-radius:15px;
+  box-shadow:0 0 20px var(--p1);
+  animation:slideUp .5s ease;
+}
+
+@keyframes slideUp{
+  from{transform:translateY(50px);opacity:0}
+  to{transform:translateY(0);opacity:1}
+}
+
+/* Animations */
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes fadeDown{
+  from{opacity:0;transform:translateY(-20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+/* ===== LUXURY RUNNING BANNER ===== */
+
+.luxury-banner{
+    width:100%;
+    overflow:hidden;
+    background:linear-gradient(90deg,#4b0082,#5e1aa8,#4b0082);
+    padding:12px 0;
+    border-radius:15px;
+    margin-bottom:20px;
+
+    /* ลดความแรงของแสง */
+    position:relative;
+}
+
+.banner-track{
+    display:inline-block;
+    white-space:nowrap;
+    font-weight:600;
+    font-size:14px;
+    color:#fff;
+    text-shadow:0 0 10px rgba(255,255,255,0.8);
+    animation:scrollLoop 60s linear infinite;
+}
+
+@keyframes scrollLoop{
+    0%{
+        transform:translateX(100%);
+    }
+    100%{
+        transform:translateX(-100%);
+    }
+}
+.luxury-banner::before,
+.luxury-banner::after{
+    content:"";
+    position:absolute;
+    top:0;
+    width:80px;
+    height:100%;
+    z-index:2;
+}
+
+.luxury-banner::before{
+    left:0;
+    background:linear-gradient(to right,#4b0082,transparent);
+}
+
+.luxury-banner::after{
+    right:0;
+    background:linear-gradient(to left,#4b0082,transparent);
+}
+
+#adminSection input{
+    width:250px;
+    padding:8px;
+    border-radius:8px;
+    border:none;
+    margin-bottom:5px;
+}
+
+#adminSection button{
+    padding:8px 15px;
+    border:none;
+    border-radius:8px;
+    background:#9d4dff;
+    color:white;
+    cursor:pointer;
+}
+#totalSales{
+    font-size:20px;
+    color:#ffd700;
+    font-weight:600;
+}
+#adminProductList button{
+    margin:5px;
+    padding:6px 12px;
+    border:none;
+    border-radius:8px;
+    background:#9d4dff;
+    color:white;
+    cursor:pointer;
+}
+
+#adminProductList input{
+    width:220px;
+    padding:6px;
+    border-radius:6px;
+    border:none;
+}
